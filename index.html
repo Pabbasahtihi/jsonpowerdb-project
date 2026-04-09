@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<form id="studentForm">
+
+Roll No: <input type="text" id="rollNo"><br><br>
+
+Full Name: <input type="text" id="fullName"><br><br>
+
+Class: <input type="text" id="class"><br><br>
+
+Birth Date: <input type="date" id="birthDate"><br><br>
+
+Address: <input type="text" id="address"><br><br>
+
+Enrollment Date: <input type="date" id="enrollDate"><br><br>
+
+<button type="button" onclick="getData()">Check Roll No</button><br><br>
+
+<button type="button" onclick="saveData()">Save</button>
+<button type="button" onclick="updateData()">Update</button>
+<button type="button" onclick="resetForm()">Reset</button>
+
+</form>
+
+<script src="script.js"></script>
+<!-- jQuery FIRST -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- JPDB library SECOND -->
+<script src="https://login2explore.com/jpdb/resources/js/0.0.3/jpdb-commons.js"></script>
+
+<!-- Your script LAST -->
+<script src="script.js"></script>
+
+</body>
+</html>
